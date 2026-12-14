@@ -143,3 +143,11 @@ body .fmc-home .home-events-heading h2{margin:0 0 10px;font-family:Anton,Impact,
 /* One left edge for everything */
 body .fmc-home .fmc-nav .home-brand{padding:0;margin:0}
 @media(max-width:640px){.fmc-home .fmc-strip-two{margin-top:20px}}
+
+/* Subtitle starts on the same left edge as the logo and the 01/02 points */
+.fmc-home .fmc-tagline{margin-left:calc(var(--carrot-h) * -.24)}
+/* Room under point 02 so it can be read before the events sheet slides over it */
+.fmc-home .fmc-hero{padding-bottom:clamp(56px,9vh,88px)}
+@media(max-width:640px){.fmc-home .fmc-hero{padding-bottom:96px}}
+@media(min-width:641px){.fmc-home .fmc-strip-two{margin-top:auto}.fmc-home .fmc-stage{padding-bottom:32px}}
+@media(min-width:641px){.fmc-home .fmc-tagline{margin-top:calc(var(--carrot-h) * .12)}}
