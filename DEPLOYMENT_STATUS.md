@@ -68,3 +68,6 @@ Google provider enabled by the owner; verified the button opens Google's account
 
 ## Homepage spacing - December 14, 2026 (published 09307eb, production verified serving room1)
 Subtitle aligned to the left edge (logo/01/02), with clearance below the carrot tip. Point 02 has clear space below it (about 9vh on desktop, 96px on phones) before the events sheet slides over. Cache room1.
+
+## Phone alignment pass - December 14, 2026 (committed locally)
+Case detail cards (.ex-panel) had zero inner padding on phones because quiet.css zeroes it while app-theme gives the panel a card look; restored 24px (18px on phones). Vet "To review" rows were a card inside a bordered list with no padding; now one padded card per row, stacking on narrow phones. Automated phone audit (390px and 360px) of stable, horse sheet, add horse, research new/cases/case detail/to review, auction, profile, events: no text outside its card and no sideways overflow. Cache phonefit1.

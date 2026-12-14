@@ -349,3 +349,11 @@ body:not(.entry-mode) #modal .close{border-radius:50%;width:36px;height:36px;dis
 /* Case titles: question on its own line */
 .xp-title-obs,.xp-title-q{display:block}
 .xp-title-q{margin-top:4px;font-weight:400;color:#6b5444}
+
+/* Cards always keep inner padding (quiet.css zeroes .ex-panel padding; app-theme gives it a card look) */
+body:not(.entry-mode) #app .ex-panel:not(.rf-application){padding:24px}
+@media(max-width:760px){body:not(.entry-mode) #app .ex-panel:not(.rf-application){padding:18px}}
+/* Case rows: one card each with inner padding (no card-inside-a-card) */
+body:not(.entry-mode) #app .ex-case-list{border:0;background:none;border-radius:0;overflow:visible;display:grid;gap:12px}
+body:not(.entry-mode) #app .ex-case-row{padding:18px 20px;border:1px solid #e6d8c3}
+@media(max-width:520px){body:not(.entry-mode) #app .ex-case-row{flex-wrap:wrap;gap:10px 14px;padding:16px 18px}body:not(.entry-mode) #app .ex-case-row>span:nth-child(2){flex:1 1 100%}}
