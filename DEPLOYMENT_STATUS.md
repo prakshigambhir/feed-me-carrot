@@ -66,5 +66,5 @@ Case titles show the observation then the question for the vet on its own line (
 ## December 10, 2026 (published d968e28, production verified serving chomp1)
 Google provider enabled by the owner; verified the button opens Google's account chooser with redirect to the Supabase callback. Homepage carrot eating sway softened (max ~1.1° instead of 3°, smooth ease). Cache chomp1.
 
-## Homepage spacing - December 14, 2026 (committed locally)
+## Homepage spacing - December 14, 2026 (published 09307eb, production verified serving room1)
 Subtitle aligned to the left edge (logo/01/02), with clearance below the carrot tip. Point 02 has clear space below it (about 9vh on desktop, 96px on phones) before the events sheet slides over. Cache room1.
